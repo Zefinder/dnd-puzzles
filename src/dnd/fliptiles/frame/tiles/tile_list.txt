@@ -1,0 +1,8 @@
+rune1_unlit.jpg
+rune1_lit.jpg
+rune2_unlit.jpg
+rune2_lit.jpg
+rune3_unlit.jpg
+rune3_lit.jpg
+rune4_unlit.jpg
+rune4_lit.jpg

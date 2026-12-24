@@ -1,0 +1,4 @@
+circle.png
+circle_0.png
+cross.png
+cross_0.png
