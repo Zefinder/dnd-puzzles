@@ -33,6 +33,11 @@ public class PipeSwitchTile extends Tile implements SwitchListener {
 		// Reset tile
 		resetTile();
 	}
+	
+	@Override
+	public String getName() {
+		return "empty_tile";
+	}
 
 	@Override
 	public void updateTile() {

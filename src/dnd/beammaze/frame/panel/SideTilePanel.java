@@ -12,12 +12,12 @@ public class SideTilePanel extends TilePanel {
 
 	private int tileStatus;
 
-	public SideTilePanel(SideTile tile, String tileBaseName) {
-		super(tile, tileBaseName);
+	public SideTilePanel(SideTile tile) {
+		super(tile);
 	}
 
-	public SideTilePanel(SideTile tile, String tileBaseName, int rotation) {
-		super(tile, tileBaseName, rotation);
+	public SideTilePanel(SideTile tile, int rotation) {
+		super(tile, rotation);
 	}
 
 	public void updatePanel() {

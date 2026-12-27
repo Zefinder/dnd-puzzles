@@ -21,6 +21,11 @@ public class StartTile extends Tile {
 	}
 	
 	@Override
+	public String getName() {
+		return "start_tile";
+	}
+	
+	@Override
 	public boolean isLitOutput() {
 		return true;
 	}

@@ -98,6 +98,11 @@ public class SideTile extends Tile {
 	}
 
 	@Override
+	public String getName() {
+		return "empty_tile";
+	}
+	
+	@Override
 	protected void updateTile() {
 		// Light left and right of input
 		// Do not update if there is already an output

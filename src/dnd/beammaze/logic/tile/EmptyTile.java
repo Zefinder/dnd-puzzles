@@ -10,6 +10,11 @@ public class EmptyTile extends Tile {
 	public EmptyTile() {
 		super(false, false, false, false, 0, false);
 	}
+	
+	@Override
+	public String getName() {
+		return "empty_tile";
+	}
 
 	@Override
 	public void updateTile() {

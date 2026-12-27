@@ -11,12 +11,12 @@ public class TileSwitchPanel extends TilePanel {
 	private static final String TILE_SWITCH_TILE_IMAGE_NAME_PARTIAL = "%s_%s_s%s_%d";
 	private static final String TILE_SWITCH_TILE_IMAGE_NAME = "%s_%s_s%s";
 
-	public TileSwitchPanel(PipeSwitchTile tile, String tileBaseName) {
-		super(tile, tileBaseName);
+	public TileSwitchPanel(PipeSwitchTile tile) {
+		super(tile);
 	}
 
-	public TileSwitchPanel(PipeSwitchTile tile, String tileBaseName, int rotation) {
-		super(tile, tileBaseName, rotation);
+	public TileSwitchPanel(PipeSwitchTile tile, int rotation) {
+		super(tile, rotation);
 	}
 
 	@Override

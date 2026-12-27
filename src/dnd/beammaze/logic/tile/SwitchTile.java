@@ -42,6 +42,11 @@ public class SwitchTile extends Tile {
 		// Notify all listeners of this switch that this switch has been disabled
 		LISTENER_MAP.get(switchId).forEach(listener -> listener.onSwitchDisable());
 	}
+	
+	@Override
+	public String getName() {
+		return "empty_tile";
+	}
 
 	@Override
 	protected void updateTile() {

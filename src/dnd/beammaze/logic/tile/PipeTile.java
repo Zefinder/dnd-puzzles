@@ -2,7 +2,7 @@ package dnd.beammaze.logic.tile;
 
 import dnd.beammaze.logic.Tile;
 
-public class PipeTile extends Tile {
+public abstract class PipeTile extends Tile {
 
 	public PipeTile(boolean north, boolean east, boolean south, boolean west, int initialRotation) {
 		super(north, east, south, west, initialRotation, true);

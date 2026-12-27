@@ -3,12 +3,12 @@ package dnd.beammaze.logic.tile;
 import dnd.beammaze.logic.Side;
 import dnd.beammaze.logic.Tile;
 
-public class ForwardTile extends Tile {
+public class ForwardTile extends TileModifier {
 
 	private boolean isRotating;
 
-	public ForwardTile(boolean north, boolean east, boolean south, boolean west, int initialRotation) {
-		super(north, east, south, west, initialRotation, true);
+	public ForwardTile(Tile tile) {
+		super(tile);
 		isRotating = false;
 	}
 
@@ -83,5 +83,10 @@ public class ForwardTile extends Tile {
 		isRotating = true;
 		super.rotate();
 		isRotating = false;
+	}
+
+	@Override
+	public String getModifierName() {
+		return "forward";
 	}
 }

@@ -190,21 +190,27 @@ public abstract class Tile {
 			updateRotation();
 		}
 	}
+	
+	public abstract String getName();
 
-	protected boolean hasUpOpened() {
+	public boolean hasUpOpened() {
 		return up;
 	}
 
-	protected boolean hasRightOpened() {
+	public boolean hasRightOpened() {
 		return right;
 	}
 
-	protected boolean hasDownOpened() {
+	public boolean hasDownOpened() {
 		return down;
 	}
 
-	protected boolean hasLeftOpened() {
+	public boolean hasLeftOpened() {
 		return left;
+	}
+	
+	public boolean canRotate() {
+		return canRotate;
 	}
 
 	public boolean isLitOutputUp() {

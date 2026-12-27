@@ -45,9 +45,9 @@ public class TilePanel extends JPanel implements MouseListener {
 	 * @param tile
 	 * @param tileName
 	 */
-	public TilePanel(Tile tile, String tileBaseName) {
+	public TilePanel(Tile tile) {
 		this.tile = tile;
-		this.tileBaseName = tileBaseName;
+		this.tileBaseName = tile.getName();
 
 		// Only the start tile will be lit, the rest will be unlit!
 		String litString = tile.isLitOutput() ? LIT : UNLIT;
@@ -57,8 +57,8 @@ public class TilePanel extends JPanel implements MouseListener {
 		this.addMouseListener(this);
 	}
 
-	public TilePanel(Tile tile, String tileBaseName, int rotation) {
-		this(tile, tileBaseName);
+	public TilePanel(Tile tile, int rotation) {
+		this(tile);
 		this.rotation = rotation;
 	}
 

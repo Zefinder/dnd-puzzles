@@ -24,7 +24,7 @@ public class TestFrame extends JFrame implements EndTileListener {
 		this.setLocationRelativeTo(null);
 		this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		
-		BoardPanel panel = BoardPanelBuilder.createBoardPanel(new File("./puzzle3.pzl"));
+		BoardPanel panel = BoardPanelBuilder.createBoardPanel(new File("./test2.pzl"));
 		JScrollPane pane = new JScrollPane(panel);
 		pane.getHorizontalScrollBar().setUnitIncrement(16);
 		pane.getHorizontalScrollBar().setPreferredSize(new Dimension(0, 0));
@@ -43,6 +43,10 @@ public class TestFrame extends JFrame implements EndTileListener {
 	
 	public void initFrame() {
 		this.setVisible(true);
+	}
+	
+	public static void main(String[] args) throws IOException, TileParserException {
+		new TestFrame().initFrame();
 	}
 
 }

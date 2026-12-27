@@ -1,6 +1,6 @@
 package dnd.beammaze.frame.panel;
 
-import dnd.beammaze.logic.tile.ForwardTile;
+import dnd.beammaze.logic.Tile;
 
 public class ForwardTilePanel extends TilePanel {
 
@@ -12,12 +12,12 @@ public class ForwardTilePanel extends TilePanel {
 	private static final String FORWARD_TILE_IMAGE_NAME = "%s_%s_%d";
 	private int tileStatus;
 
-	public ForwardTilePanel(ForwardTile tile, String tileBaseName) {
-		super(tile, tileBaseName);
+	public ForwardTilePanel(Tile tile) {
+		super(tile);
 	}
 
-	public ForwardTilePanel(ForwardTile tile, String tileBaseName, int rotation) {
-		super(tile, tileBaseName, rotation);
+	public ForwardTilePanel(Tile tile, int rotation) {
+		super(tile, rotation);
 	}
 
 	@Override

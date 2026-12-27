@@ -19,6 +19,11 @@ public class EndTile extends Tile {
 	public void setEndTileListener(EndTileListener endTileListener) {
 		this.endTileListener = endTileListener;
 	}
+	
+	@Override
+	public String getName() {
+		return "end_tile1";
+	}
 
 	@Override
 	public void updateTile() {
